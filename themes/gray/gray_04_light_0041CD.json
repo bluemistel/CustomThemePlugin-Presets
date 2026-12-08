@@ -1,0 +1,20 @@
+{
+  "_name": "グレーを使ったかわいい配色 No.4 [ライト]",
+  "_credit": "配色: ingectar-e COLOR PICKUP (https://x.com/ingectar_design / #e_color_pickup)",
+  "_palette": [
+    "#0041CD",
+    "#FF96A1",
+    "#C4C4C4"
+  ],
+  "iconColor": "Dark",
+  "color900": "#FFEBEBEB",
+  "color850": "#FFE1E1E1",
+  "color800": "#FFD4D4D4",
+  "color700": "#FFC4C4C4",
+  "color600": "#FFB1B1B1",
+  "foregroundColor": "#FF1B1B1B",
+  "foregroundDisabledColor": "#FF717171",
+  "controlBrushKey": "#FFE1E1E1",
+  "selectionColor1": "#FFFFE3E5",
+  "selectionColor2": "#FF305297"
+}

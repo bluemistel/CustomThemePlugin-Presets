@@ -1,0 +1,20 @@
+{
+  "_name": "アイリスの可愛い配色 No.4 [ライト]",
+  "_credit": "配色: ingectar-e COLOR PICKUP (https://x.com/ingectar_design / #e_color_pickup)",
+  "_palette": [
+    "#E4CAE7",
+    "#FCE4E5",
+    "#D6EFE7"
+  ],
+  "iconColor": "Dark",
+  "color900": "#FFF4E6F6",
+  "color850": "#FFECDAEE",
+  "color800": "#FFE1CCE3",
+  "color700": "#FFD2BCD4",
+  "color600": "#FFBFA8C2",
+  "foregroundColor": "#FF1D191E",
+  "foregroundDisabledColor": "#FF747074",
+  "controlBrushKey": "#FFECDAEE",
+  "selectionColor1": "#FFF6E7E8",
+  "selectionColor2": "#FF445B54"
+}

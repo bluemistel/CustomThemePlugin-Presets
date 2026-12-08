@@ -1,0 +1,20 @@
+{
+  "_name": "ピンクを使った可愛い配色 No.7 [ライト]",
+  "_credit": "配色: ingectar-e COLOR PICKUP (https://x.com/ingectar_design / #e_color_pickup)",
+  "_palette": [
+    "#005FAA",
+    "#D54B8D",
+    "#EDB886"
+  ],
+  "iconColor": "Dark",
+  "color900": "#FFDDEDFF",
+  "color850": "#FFCCE4FF",
+  "color800": "#FFB7D8FD",
+  "color700": "#FF97C9FF",
+  "color600": "#FF76B6FB",
+  "foregroundColor": "#FF101C28",
+  "foregroundDisabledColor": "#FF69737D",
+  "controlBrushKey": "#FFCCE4FF",
+  "selectionColor1": "#FFFFE2EC",
+  "selectionColor2": "#FF774915"
+}

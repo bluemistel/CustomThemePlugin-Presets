@@ -1,0 +1,20 @@
+{
+  "_name": "透明感のある寒色の配色 No.2 [ライト]",
+  "_credit": "配色: ingectar-e COLOR PICKUP (https://x.com/ingectar_design / #e_color_pickup)",
+  "_palette": [
+    "#0195D5",
+    "#5EBFE0",
+    "#A5B7DD"
+  ],
+  "iconColor": "Dark",
+  "color900": "#FFD8EFFF",
+  "color850": "#FFC4E7FF",
+  "color800": "#FFA8DCFF",
+  "color700": "#FF85CEFC",
+  "color600": "#FF5FBCF4",
+  "foregroundColor": "#FF0C1D27",
+  "foregroundDisabledColor": "#FF67747C",
+  "controlBrushKey": "#FFC4E7FF",
+  "selectionColor1": "#FFD0F2FE",
+  "selectionColor2": "#FF465576"
+}

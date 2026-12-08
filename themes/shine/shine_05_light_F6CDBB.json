@@ -1,0 +1,20 @@
+{
+  "_name": "光彩カラー No.5 [ライト]",
+  "_credit": "配色: ingectar-e COLOR PICKUP (https://x.com/ingectar_design / #e_color_pickup)",
+  "_palette": [
+    "#F6CDBB",
+    "#DDEDF0",
+    "#D1D7F1"
+  ],
+  "iconColor": "Dark",
+  "color900": "#FFFDE6DC",
+  "color850": "#FFF7DBCE",
+  "color800": "#FFEDCCBE",
+  "color700": "#FFDEBCAC",
+  "color600": "#FFCCA898",
+  "foregroundColor": "#FF201916",
+  "foregroundDisabledColor": "#FF76706E",
+  "controlBrushKey": "#FFF7DBCE",
+  "selectionColor1": "#FFE3EEF0",
+  "selectionColor2": "#FF4F546A"
+}

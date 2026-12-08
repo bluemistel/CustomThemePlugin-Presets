@@ -1,0 +1,20 @@
+{
+  "_name": "シアーブルーの可愛い配色 No.4 [ライト]",
+  "_credit": "配色: ingectar-e COLOR PICKUP (https://x.com/ingectar_design / #e_color_pickup)",
+  "_palette": [
+    "#FBDDE0",
+    "#D4ECF7",
+    "#D5ECE5"
+  ],
+  "iconColor": "Dark",
+  "color900": "#FFF7E6E8",
+  "color850": "#FFF0DBDD",
+  "color800": "#FFE5CED0",
+  "color700": "#FFD6BDBF",
+  "color600": "#FFC4A9AC",
+  "foregroundColor": "#FF1E191A",
+  "foregroundDisabledColor": "#FF747071",
+  "controlBrushKey": "#FFF0DBDD",
+  "selectionColor1": "#FFE0EEF4",
+  "selectionColor2": "#FF445962"
+}

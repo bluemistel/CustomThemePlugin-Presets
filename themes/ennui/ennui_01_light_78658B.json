@@ -1,0 +1,20 @@
+{
+  "_name": "アンニュイなカラー No.1 [ライト]",
+  "_credit": "配色: ingectar-e COLOR PICKUP (https://x.com/ingectar_design / #e_color_pickup)",
+  "_palette": [
+    "#78658B",
+    "#9EA6BC",
+    "#6B7897"
+  ],
+  "iconColor": "Dark",
+  "color900": "#FFF1E6FE",
+  "color850": "#FFE9DAF8",
+  "color800": "#FFDDCCEE",
+  "color700": "#FFCDBCE0",
+  "color600": "#FFBBA8CE",
+  "foregroundColor": "#FF1C1920",
+  "foregroundDisabledColor": "#FF737076",
+  "controlBrushKey": "#FFE9DAF8",
+  "selectionColor1": "#FFE6EBF9",
+  "selectionColor2": "#FF495572"
+}

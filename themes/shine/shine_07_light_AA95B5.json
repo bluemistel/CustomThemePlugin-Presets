@@ -1,0 +1,20 @@
+{
+  "_name": "光彩カラー No.7 [ライト]",
+  "_credit": "配色: ingectar-e COLOR PICKUP (https://x.com/ingectar_design / #e_color_pickup)",
+  "_palette": [
+    "#AA95B5",
+    "#D8B1B5",
+    "#FCF0CA"
+  ],
+  "iconColor": "Dark",
+  "color900": "#FFF2E6F9",
+  "color850": "#FFEADBF2",
+  "color800": "#FFDECDE7",
+  "color700": "#FFCFBCD9",
+  "color600": "#FFBCA9C7",
+  "foregroundColor": "#FF1D191F",
+  "foregroundDisabledColor": "#FF737075",
+  "controlBrushKey": "#FFEADBF2",
+  "selectionColor1": "#FFFDE4E6",
+  "selectionColor2": "#FF5F5534"
+}

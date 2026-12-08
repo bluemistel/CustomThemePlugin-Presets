@@ -1,0 +1,20 @@
+{
+  "_name": "夜空を感じる青色の配色 No.3 [ダーク]",
+  "_credit": "配色: ingectar-e COLOR PICKUP (https://x.com/ingectar_design / #e_color_pickup)",
+  "_palette": [
+    "#51AAC1",
+    "#0076A5",
+    "#D0C0AD"
+  ],
+  "iconColor": "Light",
+  "color900": "#FF011D2C",
+  "color850": "#FF022A3D",
+  "color800": "#FF003850",
+  "color700": "#FF154861",
+  "color600": "#FF2B5B76",
+  "foregroundColor": "#FFE7F0F6",
+  "foregroundDisabledColor": "#FF7E8B94",
+  "controlBrushKey": "#FF022A3D",
+  "selectionColor1": "#FF035767",
+  "selectionColor2": "#FF3893AA"
+}

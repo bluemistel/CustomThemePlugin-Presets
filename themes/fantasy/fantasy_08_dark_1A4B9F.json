@@ -1,0 +1,20 @@
+{
+  "_name": "ファンタジックな魔法使い配色 No.8 [ダーク]",
+  "_credit": "配色: ingectar-e COLOR PICKUP (https://x.com/ingectar_design / #e_color_pickup)",
+  "_palette": [
+    "#1A4B9F",
+    "#E3EAF7",
+    "#CCB998"
+  ],
+  "iconColor": "Light",
+  "color900": "#FF131831",
+  "color850": "#FF1E243F",
+  "color800": "#FF2A314C",
+  "color700": "#FF39415D",
+  "color600": "#FF4C5471",
+  "foregroundColor": "#FFEBEEF7",
+  "foregroundDisabledColor": "#FF858996",
+  "controlBrushKey": "#FF1E243F",
+  "selectionColor1": "#FF2C4C83",
+  "selectionColor2": "#FF5384DA"
+}

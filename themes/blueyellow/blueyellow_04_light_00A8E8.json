@@ -1,0 +1,20 @@
+{
+  "_name": "水色×黄色の可愛い配色 No.4 [ライト]",
+  "_credit": "配色: ingectar-e COLOR PICKUP (https://x.com/ingectar_design / #e_color_pickup)",
+  "_palette": [
+    "#00A8E8",
+    "#F4C430",
+    "#63D6C1"
+  ],
+  "iconColor": "Dark",
+  "color900": "#FFD7EFFF",
+  "color850": "#FFC1E8FF",
+  "color800": "#FFA6DDFD",
+  "color700": "#FF7ECFFD",
+  "color600": "#FF5ABDF2",
+  "foregroundColor": "#FF0B1D27",
+  "foregroundDisabledColor": "#FF67747C",
+  "controlBrushKey": "#FFC1E8FF",
+  "selectionColor1": "#FFFFEAB4",
+  "selectionColor2": "#FF056457"
+}

@@ -1,0 +1,20 @@
+{
+  "_name": "ブルーを使った可愛い配色 No.9 [ライト]",
+  "_credit": "配色: ingectar-e COLOR PICKUP (https://x.com/ingectar_design / #e_color_pickup)",
+  "_palette": [
+    "#2F83F6",
+    "#EAFD52",
+    "#0C3DDC"
+  ],
+  "iconColor": "Dark",
+  "color900": "#FFE0ECFE",
+  "color850": "#FFD0E3FE",
+  "color800": "#FFBBD6FD",
+  "color700": "#FFA0C6FD",
+  "color600": "#FF80B3FD",
+  "foregroundColor": "#FF121B28",
+  "foregroundDisabledColor": "#FF6A727E",
+  "controlBrushKey": "#FFD0E3FE",
+  "selectionColor1": "#FFE8F2B5",
+  "selectionColor2": "#FF335197"
+}

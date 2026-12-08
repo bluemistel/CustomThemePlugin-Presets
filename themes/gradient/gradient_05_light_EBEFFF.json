@@ -1,0 +1,20 @@
+{
+  "_name": "同系色の可愛いグラデ配色 No.5 [ライト]",
+  "_credit": "配色: ingectar-e COLOR PICKUP (https://x.com/ingectar_design / #e_color_pickup)",
+  "_palette": [
+    "#EBEFFF",
+    "#A4D4FF",
+    "#71A0F7"
+  ],
+  "iconColor": "Dark",
+  "color900": "#FFE1ECFE",
+  "color850": "#FFD3E2FE",
+  "color800": "#FFBFD5FD",
+  "color700": "#FFA5C5FD",
+  "color600": "#FF87B1FD",
+  "foregroundColor": "#FF131B29",
+  "foregroundDisabledColor": "#FF6B727E",
+  "controlBrushKey": "#FFD3E2FE",
+  "selectionColor1": "#FFE8EBF4",
+  "selectionColor2": "#FF2D597E"
+}

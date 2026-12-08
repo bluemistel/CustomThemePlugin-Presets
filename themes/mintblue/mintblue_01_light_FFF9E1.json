@@ -1,0 +1,20 @@
+{
+  "_name": "涼しげなミントブルー配色 No.1 [ライト]",
+  "_credit": "配色: ingectar-e COLOR PICKUP (https://x.com/ingectar_design / #e_color_pickup)",
+  "_palette": [
+    "#FFF9E1",
+    "#E0F7FA",
+    "#F3E5F5"
+  ],
+  "iconColor": "Dark",
+  "color900": "#FFEFEBDE",
+  "color850": "#FFE5E1D2",
+  "color800": "#FFD9D4C2",
+  "color700": "#FFC9C4B1",
+  "color600": "#FFB7B19D",
+  "foregroundColor": "#FF1C1B16",
+  "foregroundDisabledColor": "#FF72716E",
+  "controlBrushKey": "#FFE5E1D2",
+  "selectionColor1": "#FFE1EEF0",
+  "selectionColor2": "#FF5D505F"
+}

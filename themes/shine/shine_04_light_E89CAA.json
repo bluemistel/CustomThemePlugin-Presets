@@ -1,0 +1,20 @@
+{
+  "_name": "光彩カラー No.4 [ライト]",
+  "_credit": "配色: ingectar-e COLOR PICKUP (https://x.com/ingectar_design / #e_color_pickup)",
+  "_palette": [
+    "#E89CAA",
+    "#FAE3AD",
+    "#78DFDE"
+  ],
+  "iconColor": "Dark",
+  "color900": "#FFFFE3E7",
+  "color850": "#FFFED5DC",
+  "color800": "#FFFFC1CC",
+  "color700": "#FFF2AFBB",
+  "color600": "#FFE09BA7",
+  "foregroundColor": "#FF241619",
+  "foregroundDisabledColor": "#FF796E70",
+  "controlBrushKey": "#FFFED5DC",
+  "selectionColor1": "#FFF8EACA",
+  "selectionColor2": "#FF086262"
+}

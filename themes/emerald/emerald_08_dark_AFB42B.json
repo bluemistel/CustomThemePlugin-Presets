@@ -1,0 +1,20 @@
+{
+  "_name": "オリエンタルなエメラルド配色 No.8 [ダーク]",
+  "_credit": "配色: ingectar-e COLOR PICKUP (https://x.com/ingectar_design / #e_color_pickup)",
+  "_palette": [
+    "#AFB42B",
+    "#388E3C",
+    "#795548"
+  ],
+  "iconColor": "Light",
+  "color900": "#FF27150F",
+  "color850": "#FF34211A",
+  "color800": "#FF412E26",
+  "color700": "#FF513D36",
+  "color600": "#FF655048",
+  "foregroundColor": "#FFF6ECE8",
+  "foregroundDisabledColor": "#FF948580",
+  "controlBrushKey": "#FF34211A",
+  "selectionColor1": "#FF4F5105",
+  "selectionColor2": "#FF898D10"
+}

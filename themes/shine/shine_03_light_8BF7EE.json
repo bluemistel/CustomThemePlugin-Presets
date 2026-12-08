@@ -1,0 +1,20 @@
+{
+  "_name": "光彩カラー No.3 [ライト]",
+  "_credit": "配色: ingectar-e COLOR PICKUP (https://x.com/ingectar_design / #e_color_pickup)",
+  "_palette": [
+    "#8BF7EE",
+    "#DD6AC2",
+    "#FBE980"
+  ],
+  "iconColor": "Dark",
+  "color900": "#FFC1F8F2",
+  "color850": "#FFACF1EA",
+  "color800": "#FF96E6DE",
+  "color700": "#FF7DD7CF",
+  "color600": "#FF62C4BD",
+  "foregroundColor": "#FF0B1E1D",
+  "foregroundDisabledColor": "#FF687573",
+  "controlBrushKey": "#FFACF1EA",
+  "selectionColor1": "#FFFEE1F5",
+  "selectionColor2": "#FF625601"
+}

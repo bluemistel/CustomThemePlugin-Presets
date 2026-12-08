@@ -1,0 +1,20 @@
+{
+  "_name": "メロウなラベンダー配色 No.8 [ライト]",
+  "_credit": "配色: ingectar-e COLOR PICKUP (https://x.com/ingectar_design / #e_color_pickup)",
+  "_palette": [
+    "#D5BFA6",
+    "#C9BEE0",
+    "#FFF5EA"
+  ],
+  "iconColor": "Dark",
+  "color900": "#FFEEE8FB",
+  "color850": "#FFE4DDF5",
+  "color800": "#FFD8CFEA",
+  "color700": "#FFC8BFDC",
+  "color600": "#FFB5ABCA",
+  "foregroundColor": "#FF1B191F",
+  "foregroundDisabledColor": "#FF727175",
+  "controlBrushKey": "#FFE4DDF5",
+  "selectionColor1": "#FFF6E9D9",
+  "selectionColor2": "#FF64513B"
+}

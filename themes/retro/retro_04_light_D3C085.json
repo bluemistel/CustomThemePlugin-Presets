@@ -1,0 +1,20 @@
+{
+  "_name": "レトロポップな可愛い配色 No.4 [ライト]",
+  "_credit": "配色: ingectar-e COLOR PICKUP (https://x.com/ingectar_design / #e_color_pickup)",
+  "_palette": [
+    "#D3C085",
+    "#FA9EB7",
+    "#7D1841"
+  ],
+  "iconColor": "Dark",
+  "color900": "#FFF5EBCB",
+  "color850": "#FFEEE1B9",
+  "color800": "#FFE3D4A6",
+  "color700": "#FFD4C391",
+  "color600": "#FFC1B07B",
+  "foregroundColor": "#FF1E1A10",
+  "foregroundDisabledColor": "#FF74716A",
+  "controlBrushKey": "#FFEEE1B9",
+  "selectionColor1": "#FFFFE3E9",
+  "selectionColor2": "#FF883350"
+}

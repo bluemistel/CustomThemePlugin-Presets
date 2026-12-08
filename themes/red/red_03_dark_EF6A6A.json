@@ -1,0 +1,20 @@
+{
+  "_name": "赤色をつかった可愛い配色 No.3 [ダーク]",
+  "_credit": "配色: ingectar-e COLOR PICKUP (https://x.com/ingectar_design / #e_color_pickup)",
+  "_palette": [
+    "#EF6A6A",
+    "#D0D686",
+    "#E6A298"
+  ],
+  "iconColor": "Light",
+  "color900": "#FF370408",
+  "color850": "#FF461213",
+  "color800": "#FF551F1F",
+  "color700": "#FF662F2E",
+  "color600": "#FF7C4241",
+  "foregroundColor": "#FFF7ECEB",
+  "foregroundDisabledColor": "#FF958584",
+  "controlBrushKey": "#FF461213",
+  "selectionColor1": "#FF4F5105",
+  "selectionColor2": "#FF888C3D"
+}

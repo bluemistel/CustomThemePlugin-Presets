@@ -1,0 +1,20 @@
+{
+  "_name": "グレーを使ったかわいい配色 No.3 [ライト]",
+  "_credit": "配色: ingectar-e COLOR PICKUP (https://x.com/ingectar_design / #e_color_pickup)",
+  "_palette": [
+    "#C58FD2",
+    "#91E86A",
+    "#C4C4C4"
+  ],
+  "iconColor": "Dark",
+  "color900": "#FFEBEBEB",
+  "color850": "#FFE1E1E1",
+  "color800": "#FFD4D4D4",
+  "color700": "#FFC4C4C4",
+  "color600": "#FFB1B1B1",
+  "foregroundColor": "#FF1B1B1B",
+  "foregroundDisabledColor": "#FF717171",
+  "controlBrushKey": "#FFE1E1E1",
+  "selectionColor1": "#FFF9E2FE",
+  "selectionColor2": "#FF316417"
+}

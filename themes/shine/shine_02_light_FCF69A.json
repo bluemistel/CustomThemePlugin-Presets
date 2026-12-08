@@ -1,0 +1,20 @@
+{
+  "_name": "光彩カラー No.2 [ライト]",
+  "_credit": "配色: ingectar-e COLOR PICKUP (https://x.com/ingectar_design / #e_color_pickup)",
+  "_palette": [
+    "#FCF69A",
+    "#DCFADB",
+    "#E4C1E8"
+  ],
+  "iconColor": "Dark",
+  "color900": "#FFF1EEBE",
+  "color850": "#FFE8E5A9",
+  "color800": "#FFDCD893",
+  "color700": "#FFCDC87C",
+  "color600": "#FFBBB563",
+  "foregroundColor": "#FF1C1B0B",
+  "foregroundDisabledColor": "#FF737267",
+  "controlBrushKey": "#FFE8E5A9",
+  "selectionColor1": "#FFDFF1DF",
+  "selectionColor2": "#FF67496A"
+}

@@ -1,0 +1,20 @@
+{
+  "_name": "光彩カラー No.9 [ライト]",
+  "_credit": "配色: ingectar-e COLOR PICKUP (https://x.com/ingectar_design / #e_color_pickup)",
+  "_palette": [
+    "#9EF0EC",
+    "#BA79CB",
+    "#9AD0EB"
+  ],
+  "iconColor": "Dark",
+  "color900": "#FFCAF5F3",
+  "color850": "#FFB8EDEA",
+  "color800": "#FFA4E2DF",
+  "color700": "#FF8FD3CF",
+  "color600": "#FF77C0BD",
+  "foregroundColor": "#FF0F1E1D",
+  "foregroundDisabledColor": "#FF6A7473",
+  "controlBrushKey": "#FFB8EDEA",
+  "selectionColor1": "#FFF9E2FF",
+  "selectionColor2": "#FF285C74"
+}

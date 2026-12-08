@@ -1,0 +1,20 @@
+{
+  "_name": "アンニュイなカラー No.3 [ライト]",
+  "_credit": "配色: ingectar-e COLOR PICKUP (https://x.com/ingectar_design / #e_color_pickup)",
+  "_palette": [
+    "#C7CCBE",
+    "#B5B278",
+    "#6B887E"
+  ],
+  "iconColor": "Dark",
+  "color900": "#FFEFEDCD",
+  "color850": "#FFE6E4BC",
+  "color800": "#FFD9D7AA",
+  "color700": "#FFCAC795",
+  "color600": "#FFB7B47F",
+  "foregroundColor": "#FF1C1B11",
+  "foregroundDisabledColor": "#FF72726A",
+  "controlBrushKey": "#FFE6E4BC",
+  "selectionColor1": "#FFE9EDE4",
+  "selectionColor2": "#FF405C53"
+}

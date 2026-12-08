@@ -1,0 +1,20 @@
+{
+  "_name": "浅葱色の可愛い配色 No.1 [ライト]",
+  "_credit": "配色: ingectar-e COLOR PICKUP (https://x.com/ingectar_design / #e_color_pickup)",
+  "_palette": [
+    "#FCE4EC",
+    "#FFF9C4",
+    "#52B2BA"
+  ],
+  "iconColor": "Dark",
+  "color900": "#FFC5F6FA",
+  "color850": "#FFB1EEF3",
+  "color800": "#FF9CE3E9",
+  "color700": "#FF85D3DA",
+  "color600": "#FF6CC1C8",
+  "foregroundColor": "#FF0D1E1F",
+  "foregroundDisabledColor": "#FF697475",
+  "controlBrushKey": "#FFB1EEF3",
+  "selectionColor1": "#FFF5E7EB",
+  "selectionColor2": "#FF5D5727"
+}

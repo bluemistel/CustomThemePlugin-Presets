@@ -1,0 +1,20 @@
+{
+  "_name": "ナチュラルな花緑青の配色 No.6 [ライト]",
+  "_credit": "配色: ingectar-e COLOR PICKUP (https://x.com/ingectar_design / #e_color_pickup)",
+  "_palette": [
+    "#DC8A84",
+    "#E6E1DB",
+    "#00A381"
+  ],
+  "iconColor": "Dark",
+  "color900": "#FFBDFBE5",
+  "color850": "#FFA7F4DA",
+  "color800": "#FF8FE9CC",
+  "color700": "#FF75DBBB",
+  "color600": "#FF57C9A7",
+  "foregroundColor": "#FF0A1F19",
+  "foregroundDisabledColor": "#FF677570",
+  "controlBrushKey": "#FFA7F4DA",
+  "selectionColor1": "#FFF0EAE3",
+  "selectionColor2": "#FF853B38"
+}
