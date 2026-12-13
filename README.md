@@ -1,6 +1,6 @@
 # YMM4 カスタムテーマ プリセット集
 
-YMM4（ゆっくりMovieMaker4）用の「カスタムテーマプラグイン」で読み込める、テーマファイル（.json）160種のセットです。
+YMM4（ゆっくりMovieMaker4）用の「カスタムテーマプラグイン」で読み込める、テーマファイル（.json）211種のセットです。
 
 ![テーマ一覧](images/thumbnail.png)
 
@@ -11,7 +11,7 @@ YMM4（ゆっくりMovieMaker4）用の「カスタムテーマプラグイン�
 > プラグインの作者は **tetra-te** 様です。このテーマ集はプラグインとは別の、非公式の配布物です。
 
 ## ダウンロード
-[Releases](../../releases/latest) から `ymm4-themes-v1.0.0.zip` をダウンロードしてください。
+[Releases](../../releases/latest) から `ymm4-themes-v1.1.0.zip` をダウンロードしてください。
 
 ## 使い方
 1. [カスタムテーマプラグイン](https://github.com/tetra-te/CustomThemePlugin) をYMM4に導入する
@@ -40,6 +40,12 @@ YMM4（ゆっくりMovieMaker4）用の「カスタムテーマプラグイン�
 | `red` | 赤色をつかった可愛い配色 | ダーク | 9 |
 | `fantasy` | ファンタジックな魔法使い配色 | ダーク | 8 |
 | `nightsky` | 夜空を感じる青色の配色 | ダーク | 9 |
+| `romanticblue` | ロマンティックなブルー配色 | ライト | 9 |
+| `yellow` | イエローを使った可愛い配色 | ライト | 9 |
+| `sunset` | 夕暮れ時のオレンジ配色 | ライト | 9 |
+| `softwarm` | やわらか暖色の可愛い配色 | ライト | 9 |
+| `pokapoka` | ぽかぽかカラー | ライト | 8 |
+| `brown` | ブラウンを使った可愛い配色 | ダーク | 7 |
 
 `preview.html` をブラウザで開くと、テーマごとの色の割り当てを確認できます。
 

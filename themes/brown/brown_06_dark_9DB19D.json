@@ -1,0 +1,20 @@
+{
+  "_name": "ブラウンを使った可愛い配色 No.6 [ダーク]",
+  "_credit": "配色: ingectar-e COLOR PICKUP (https://x.com/ingectar_design / #e_color_pickup)",
+  "_palette": [
+    "#9DB19D",
+    "#786C66",
+    "#D0CED0"
+  ],
+  "iconColor": "Light",
+  "color900": "#FF141D14",
+  "color850": "#FF202920",
+  "color800": "#FF2C362C",
+  "color700": "#FF3B463B",
+  "color600": "#FF4E594E",
+  "foregroundColor": "#FFEAF1EA",
+  "foregroundDisabledColor": "#FF828D82",
+  "controlBrushKey": "#FF202920",
+  "selectionColor1": "#FF5B483F",
+  "selectionColor2": "#FF968177"
+}

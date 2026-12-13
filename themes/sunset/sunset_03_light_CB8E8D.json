@@ -1,0 +1,20 @@
+{
+  "_name": "夕暮れ時のオレンジ配色 No.3 [ライト]",
+  "_credit": "配色: ingectar-e COLOR PICKUP (https://x.com/ingectar_design / #e_color_pickup)",
+  "_palette": [
+    "#CB8E8D",
+    "#F08961",
+    "#B5B0C6"
+  ],
+  "iconColor": "Dark",
+  "color900": "#FFFEE4E3",
+  "color850": "#FFFFD6D5",
+  "color800": "#FFF9C6C4",
+  "color700": "#FFEBB4B3",
+  "color600": "#FFDAA09F",
+  "foregroundColor": "#FF231717",
+  "foregroundDisabledColor": "#FF786F6F",
+  "controlBrushKey": "#FFFFD6D5",
+  "selectionColor1": "#FFFFE5DB",
+  "selectionColor2": "#FF8A3916"
+}

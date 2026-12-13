@@ -1,0 +1,20 @@
+{
+  "_name": "やわらか暖色の可愛い配色 No.6 [ライト]",
+  "_credit": "配色: ingectar-e COLOR PICKUP (https://x.com/ingectar_design / #e_color_pickup)",
+  "_palette": [
+    "#FF9969",
+    "#D9A373",
+    "#B2D0B5"
+  ],
+  "iconColor": "Dark",
+  "color900": "#FFFEE5DA",
+  "color850": "#FFFED8C7",
+  "color800": "#FFFDC6AE",
+  "color700": "#FFFEAE89",
+  "color600": "#FFF0986F",
+  "foregroundColor": "#FF26160F",
+  "foregroundDisabledColor": "#FF7C6E68",
+  "controlBrushKey": "#FFFED8C7",
+  "selectionColor1": "#FFFEE6D2",
+  "selectionColor2": "#FF435D46"
+}

@@ -1,0 +1,20 @@
+{
+  "_name": "ぽかぽかカラー No.5 [ライト]",
+  "_credit": "配色: ingectar-e COLOR PICKUP (https://x.com/ingectar_design / #e_color_pickup)",
+  "_palette": [
+    "#D8B5AA",
+    "#912D41",
+    "#DB9777"
+  ],
+  "iconColor": "Dark",
+  "color900": "#FFFEE4E6",
+  "color850": "#FFFFD5D9",
+  "color800": "#FFFEC2C8",
+  "color700": "#FFFDAAB2",
+  "color600": "#FFF3909C",
+  "foregroundColor": "#FF271517",
+  "foregroundDisabledColor": "#FF7D6D6E",
+  "controlBrushKey": "#FFFFD5D9",
+  "selectionColor1": "#FFFCE6DF",
+  "selectionColor2": "#FF7F4324"
+}

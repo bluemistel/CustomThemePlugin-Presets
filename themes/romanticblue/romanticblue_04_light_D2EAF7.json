@@ -1,0 +1,20 @@
+{
+  "_name": "ロマンティックなブルー配色 No.4 [ライト]",
+  "_credit": "配色: ingectar-e COLOR PICKUP (https://x.com/ingectar_design / #e_color_pickup)",
+  "_palette": [
+    "#D2EAF7",
+    "#FFECB3",
+    "#64ADF4"
+  ],
+  "iconColor": "Dark",
+  "color900": "#FFDDEDFF",
+  "color850": "#FFCBE4FE",
+  "color800": "#FFB4D9FE",
+  "color700": "#FF95C9FF",
+  "color600": "#FF74B7F8",
+  "foregroundColor": "#FF0F1C28",
+  "foregroundDisabledColor": "#FF69737D",
+  "controlBrushKey": "#FFCBE4FE",
+  "selectionColor1": "#FFDFEEF6",
+  "selectionColor2": "#FF64541D"
+}

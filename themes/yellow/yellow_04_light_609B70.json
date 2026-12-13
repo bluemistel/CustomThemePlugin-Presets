@@ -1,0 +1,20 @@
+{
+  "_name": "イエローを使った可愛い配色 No.4 [ライト]",
+  "_credit": "配色: ingectar-e COLOR PICKUP (https://x.com/ingectar_design / #e_color_pickup)",
+  "_palette": [
+    "#609B70",
+    "#D79159",
+    "#F3E281"
+  ],
+  "iconColor": "Dark",
+  "color900": "#FFD4F5DB",
+  "color850": "#FFC4EECE",
+  "color800": "#FFB3E2BE",
+  "color700": "#FF9FD3AC",
+  "color600": "#FF8AC197",
+  "foregroundColor": "#FF131E15",
+  "foregroundDisabledColor": "#FF6C746E",
+  "controlBrushKey": "#FFC4EECE",
+  "selectionColor1": "#FFFFE6D4",
+  "selectionColor2": "#FF625602"
+}
